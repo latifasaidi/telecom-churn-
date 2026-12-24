@@ -8,6 +8,10 @@ This project started from a workshop notebook by Bassem Ben Hamed. I rewrote and
 
 ## Dataset
 
+Source: the public "Churn in Telecom's dataset", also available on Kaggle. The data is in `churn.csv`.
+
+Source: the public "Churn in Telecom's dataset", also available on Kaggle. It is included here as `churn.csv`.
+
 3,333 customers, 21 columns. 483 customers left (14.5%), so the classes are imbalanced: a model that always predicts "stays" is right 85.5% of the time without finding a single churner.
 
 The phone number is removed at loading, and each charge column is dropped because it is exactly the matching minutes times a fixed price.
